@@ -10,7 +10,7 @@
       "updated_label": "Oldest source updated",
       "note": "Latest figures are preliminary and may be revised. Each row uses the latest period available for both.",
       "period": "2026-11-01",
-      "sample": true,
+      "sample": false,
       "rows": [
         {
           "label": "Unemployment rate",
@@ -53,7 +53,7 @@
       "updated_label": "Updated",
       "note": "Inflation-adjusted, seasonally adjusted. 2025 Q2 = 100. Scale starts at 100.",
       "period": "2026-07-01",
-      "sample": true,
+      "sample": false,
       "big": "+2.1%",
       "label": "Massachusetts real GDP, past year",
       "text": "The U.S. grew 2.3% over the same four quarters.",
@@ -109,9 +109,9 @@
             "values": [
               100,
               100.9563,
-              101.0089,
-              101.6322,
-              102.1915,
+              101.0087,
+              101.6321,
+              102.1916,
               103.2607
             ]
           },
@@ -120,11 +120,11 @@
             "color": "blue",
             "values": [
               100,
-              100.6431,
-              100.1571,
-              101.152,
-              101.832,
-              102.8049
+              100.643,
+              100.1568,
+              101.1521,
+              101.8321,
+              102.805
             ]
           }
         ]
@@ -139,7 +139,7 @@
       "updated_label": "Updated",
       "note": "Seasonally adjusted, November preliminary. October 2025 not published. Scale starts at 3%.",
       "period": "2026-11-01",
-      "sample": true,
+      "sample": false,
       "big": "4.1%",
       "label": "Massachusetts, November",
       "text": "Down from 4.7% a year earlier. The U.S. rate is 4.0%.",
@@ -304,7 +304,7 @@
       "updated_label": "Updated",
       "note": "Not seasonally adjusted. Boston figures come out every other month and vary more.",
       "period": "2026-11-01",
-      "sample": true,
+      "sample": false,
       "big": "4.2%",
       "label": "Boston area, November",
       "text": "Consumer prices over the past 12 months. The U.S. rate was 3.7%.",
@@ -355,16 +355,16 @@
             "color": "gray",
             "values": [
               3.0005,
-              2.3905,
-              2.355,
-              2.705,
-              3.0125,
-              2.735,
-              2.3865,
-              3.2565,
-              4.2485,
-              3.365,
-              3.7375,
+              2.3907,
+              2.3549,
+              2.7049,
+              3.0127,
+              2.7351,
+              2.3864,
+              3.2564,
+              4.2487,
+              3.3648,
+              3.7377,
               3.677
             ]
           },
@@ -372,18 +372,18 @@
             "name": "Boston area",
             "color": "blue",
             "values": [
-              3.852,
-              2.495,
-              2.9975,
-              3.2425,
-              3.256,
+              3.8519,
+              2.4949,
+              2.9976,
+              3.2423,
+              3.2558,
               2.771,
               1.414,
-              1.9575,
-              3.2075,
+              1.9574,
+              3.2076,
               3.705,
-              3.809,
-              4.2325
+              3.8091,
+              4.2326
             ]
           }
         ]
@@ -394,11 +394,11 @@
       "type": "chart",
       "title": "New unemployment claims are running below last year’s level",
       "source": "U.S. Department of Labor, via FRED",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "updated_label": "Updated",
       "note": "Not seasonally adjusted: claims rise every winter. The latest week may be revised.",
       "period": "2026-12-19",
-      "sample": true,
+      "sample": false,
       "big": "7,583",
       "label": "Week ending Dec 19",
       "text": "Down 11% from 8,517 in the same week last year.",
@@ -522,7 +522,7 @@
       "updated_label": "Updated",
       "note": "October 2026, the latest by county. Not seasonally adjusted, so not comparable with the state rate.",
       "period": "2026-10-01",
-      "sample": true,
+      "sample": false,
       "highest": {
         "name": "Hampden",
         "value": "4.6%"
@@ -631,7 +631,7 @@
       "updated_label": "Updated",
       "note": "Seasonally adjusted. Monthly figures vary widely, so three-month totals are compared.",
       "period": "2026-11-01",
-      "sample": true,
+      "sample": false,
       "big": "4,059",
       "label": "Homes permitted, September to November",
       "text": "Up 15% from 3,544 in the same months a year earlier.",
@@ -728,10 +728,10 @@
       "updated_label": "Updated",
       "note": "Preliminary. Lines show average weekday boardings. October is incomplete.",
       "period": "2026-09-01",
-      "sample": true,
+      "sample": false,
       "big": "25.5M",
       "label": "Trips in September",
-      "text": "Up 8.7% from a year earlier in MassDOT data. Federal data show a 3.0% rise.",
+      "text": "Up 8.7% from a year earlier in MassDOT data.",
       "chart": {
         "kind": "line",
         "scale": {
@@ -774,76 +774,76 @@
             "name": "Commuter rail",
             "color": "gray",
             "values": [
-              100800,
-              104240,
-              111640,
-              106440,
-              101640,
-              99040,
-              111400,
-              113600,
-              114360,
-              106880,
-              113040,
-              114880,
-              116360
+              100801,
+              104224,
+              111652,
+              106426,
+              101635,
+              99027,
+              111388,
+              113593,
+              114361,
+              106879,
+              113033,
+              114886,
+              116374
             ]
           },
           {
             "name": "Light rail",
             "color": "white",
             "values": [
-              128960,
-              137640,
-              131880,
-              86800,
-              125200,
+              128972,
+              137649,
+              131877,
+              86809,
+              125216,
               127200,
-              131760,
-              144640,
-              125840,
-              139480,
-              132880,
-              113840,
-              136400
+              131753,
+              144641,
+              125853,
+              139481,
+              132866,
+              113851,
+              136417
             ]
           },
           {
             "name": "Bus",
             "color": "orange",
             "values": [
-              324040,
-              324160,
+              324049,
+              324178,
               304800,
-              277680,
-              279120,
-              270560,
-              312760,
-              329040,
-              335160,
-              331280,
-              328760,
-              312640,
-              348440
+              277671,
+              279110,
+              270557,
+              312754,
+              329037,
+              335175,
+              331294,
+              328761,
+              312642,
+              348460
             ]
           },
           {
             "name": "Subway",
             "color": "blue",
             "values": [
-              350120,
-              368960,
-              353240,
-              310040,
-              311200,
-              324080,
-              345680,
-              365120,
-              360160,
-              390720,
-              344320,
-              330920,
-              383720
+              350110,
+              368974,
+              353248,
+              310048,
+              311190,
+              324069,
+              345690,
+              365135,
+              360174,
+              390724,
+              344335,
+              330905,
+              383721
             ]
           }
         ]
@@ -856,50 +856,50 @@
       "source": "National Transit Database (FTA)",
       "updated": "2026-12-01",
       "updated_label": "Updated",
-      "note": "Trips in September 2026 against September 2025. One year of change; service levels also differ.",
-      "period": "2026-09-01",
-      "sample": true,
+      "note": "Trips in October 2026 against October 2025. One year of change; service levels also differ.",
+      "period": "2026-10-01",
+      "sample": false,
       "bars": [
-        {
-          "city": "Philadelphia",
-          "agency": "SEPTA",
-          "value": 23,
-          "text": "+23.0%",
-          "focus": false
-        },
         {
           "city": "San Francisco Bay",
           "agency": "BART",
-          "value": 13.1,
-          "text": "+13.1%",
+          "value": 14.1,
+          "text": "+14.1%",
           "focus": false
         },
         {
           "city": "Washington",
           "agency": "WMATA",
-          "value": 4,
-          "text": "+4.0%",
+          "value": 9.15,
+          "text": "+9.2%",
           "focus": false
         },
         {
           "city": "Chicago",
           "agency": "CTA",
-          "value": 3.6,
-          "text": "+3.6%",
+          "value": 6.42,
+          "text": "+6.4%",
+          "focus": false
+        },
+        {
+          "city": "New York City",
+          "agency": "NYC Transit",
+          "value": 6.02,
+          "text": "+6.0%",
           "focus": false
         },
         {
           "city": "Boston",
           "agency": "MBTA",
-          "value": 3,
-          "text": "+3.0%",
+          "value": 3.53,
+          "text": "+3.5%",
           "focus": true
         },
         {
-          "city": "New York City",
-          "agency": "NYC Transit",
-          "value": 0,
-          "text": "0.0%",
+          "city": "Philadelphia",
+          "agency": "SEPTA",
+          "value": 2.72,
+          "text": "+2.7%",
           "focus": false
         }
       ]
@@ -913,7 +913,7 @@
       "updated_label": "Newest item",
       "note": "umass.edu/donahue/publications",
       "period": "2026-12-01",
-      "sample": true,
+      "sample": false,
       "updated_text": "December 2026",
       "items": [
         {
