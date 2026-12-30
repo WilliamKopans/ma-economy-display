@@ -1,0 +1,71 @@
+name: Update display
+
+on:
+  schedule:
+    - cron: "47 13,15,21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-display
+  cancel-in-progress: false
+
+env:
+  LANG: C.UTF-8
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Install R
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-httr2 r-cran-jsonlite r-cran-xml2 r-cran-testthat
+
+      - name: Run tests
+        run: Rscript tests/run.R
+
+      - name: Collect data
+        run: Rscript R/update.R
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+
+      - name: Save new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/display.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update data"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Report problems
+        run: |
+          if [ -s failures.txt ]; then
+            cat failures.txt
+            echo "::error::Some sources failed. The display kept its last good data."
+            exit 1
+          fi
