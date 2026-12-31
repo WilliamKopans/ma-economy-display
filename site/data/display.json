@@ -1,0 +1,1013 @@
+{
+  "checked": "2026-12-30",
+  "slides": [
+    {
+      "id": "comparison",
+      "type": "table",
+      "title": "Massachusetts is growing at close to the national pace",
+      "source": "BLS, BEA and Census Bureau, via FRED",
+      "updated": "2026-12-04",
+      "updated_label": "Oldest source updated",
+      "note": "Latest figures are preliminary and may be revised. Each row uses the latest period available for both.",
+      "period": "2026-11-01",
+      "sample": false,
+      "rows": [
+        {
+          "label": "Unemployment rate",
+          "period": "November",
+          "ma": "4.1%",
+          "us": "4.0%"
+        },
+        {
+          "label": "Jobs, past 12 months",
+          "period": "November",
+          "ma": "+0.4%",
+          "us": "+0.5%"
+        },
+        {
+          "label": "Real GDP, past 12 months",
+          "period": "Third quarter",
+          "ma": "+2.1%",
+          "us": "+2.3%"
+        },
+        {
+          "label": "Consumer prices, past 12 months",
+          "period": "November, Boston area",
+          "ma": "+4.2%",
+          "us": "+3.7%"
+        },
+        {
+          "label": "Business applications, past 12 months",
+          "period": "November",
+          "ma": "+7.1%",
+          "us": "−6.2%"
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "type": "chart",
+      "title": "State output is growing, a little more slowly than the nation’s",
+      "source": "Bureau of Economic Analysis (BEA), via FRED",
+      "updated": "2026-12-23",
+      "updated_label": "Updated",
+      "note": "Inflation-adjusted, seasonally adjusted. 2025 Q2 = 100. Scale starts at 100.",
+      "period": "2026-07-01",
+      "sample": false,
+      "big": "+2.1%",
+      "label": "Massachusetts real GDP, past year",
+      "text": "The U.S. grew 2.3% over the same four quarters.",
+      "chart": {
+        "kind": "line",
+        "scale": {
+          "min": 100,
+          "max": 104,
+          "ticks": [
+            {
+              "at": 100,
+              "text": "100"
+            },
+            {
+              "at": 101,
+              "text": "101"
+            },
+            {
+              "at": 102,
+              "text": "102"
+            },
+            {
+              "at": 103,
+              "text": "103"
+            },
+            {
+              "at": 104,
+              "text": "104"
+            }
+          ]
+        },
+        "x": [
+          {
+            "at": 0,
+            "text": "2025 Q2",
+            "align": "left"
+          },
+          {
+            "at": 0.4,
+            "text": "2025 Q4",
+            "align": "center"
+          },
+          {
+            "at": 1,
+            "text": "2026 Q3",
+            "align": "right"
+          }
+        ],
+        "series": [
+          {
+            "name": "United States",
+            "color": "gray",
+            "values": [
+              100,
+              100.9563,
+              101.0087,
+              101.6321,
+              102.1916,
+              103.2607
+            ]
+          },
+          {
+            "name": "Massachusetts",
+            "color": "blue",
+            "values": [
+              100,
+              100.643,
+              100.1568,
+              101.1521,
+              101.8321,
+              102.805
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "unemployment",
+      "type": "chart",
+      "title": "Massachusetts unemployment is back in line with the nation",
+      "source": "Bureau of Labor Statistics (BLS), via FRED",
+      "updated": "2026-12-18",
+      "updated_label": "Updated",
+      "note": "Seasonally adjusted, November preliminary. October 2025 not published. Scale starts at 3%.",
+      "period": "2026-11-01",
+      "sample": false,
+      "big": "4.1%",
+      "label": "Massachusetts, November",
+      "text": "Down from 4.7% a year earlier. The U.S. rate is 4.0%.",
+      "chart": {
+        "kind": "line",
+        "scale": {
+          "min": 3,
+          "max": 5,
+          "ticks": [
+            {
+              "at": 3,
+              "text": "3%"
+            },
+            {
+              "at": 4,
+              "text": "4%"
+            },
+            {
+              "at": 5,
+              "text": "5%"
+            }
+          ]
+        },
+        "x": [
+          {
+            "at": 0,
+            "text": "2023",
+            "align": "left"
+          },
+          {
+            "at": 0.26087,
+            "text": "2024",
+            "align": "left"
+          },
+          {
+            "at": 0.521739,
+            "text": "2025",
+            "align": "left"
+          },
+          {
+            "at": 0.782609,
+            "text": "2026",
+            "align": "left"
+          }
+        ],
+        "series": [
+          {
+            "name": "United States",
+            "color": "gray",
+            "values": [
+              3.5,
+              3.6,
+              3.5,
+              3.4,
+              3.6,
+              3.6,
+              3.5,
+              3.7,
+              3.7,
+              3.9,
+              3.7,
+              3.8,
+              3.7,
+              3.9,
+              3.9,
+              3.9,
+              3.9,
+              4.1,
+              4.2,
+              4.2,
+              4.1,
+              4.1,
+              4.2,
+              4.1,
+              4,
+              4.2,
+              4.2,
+              4.2,
+              4.3,
+              4.1,
+              4.3,
+              4.3,
+              4.4,
+              null,
+              4.5,
+              4.4,
+              4.3,
+              4.4,
+              4.3,
+              4.3,
+              4.3,
+              4.2,
+              4.1,
+              4.1,
+              4.2,
+              4.1,
+              4
+            ]
+          },
+          {
+            "name": "Massachusetts",
+            "color": "blue",
+            "values": [
+              3.5,
+              3.5,
+              3.4,
+              3.3,
+              3.4,
+              3.3,
+              3.4,
+              3.4,
+              3.5,
+              3.6,
+              3.6,
+              3.7,
+              3.7,
+              3.8,
+              3.8,
+              3.9,
+              4,
+              4,
+              4.1,
+              4.1,
+              4.1,
+              4.1,
+              4.1,
+              4.1,
+              4.2,
+              4.3,
+              4.3,
+              4.4,
+              4.4,
+              4.4,
+              4.5,
+              4.5,
+              4.6,
+              null,
+              4.7,
+              4.7,
+              4.7,
+              4.8,
+              4.7,
+              4.7,
+              4.5,
+              4.4,
+              4.4,
+              4.3,
+              4.3,
+              4.2,
+              4.1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "inflation",
+      "type": "chart",
+      "title": "Boston-area inflation is above the national rate",
+      "source": "Bureau of Labor Statistics (BLS), via FRED",
+      "updated": "2026-12-10",
+      "updated_label": "Updated",
+      "note": "Not seasonally adjusted. Boston figures come out every other month and vary more.",
+      "period": "2026-11-01",
+      "sample": false,
+      "big": "4.2%",
+      "label": "Boston area, November",
+      "text": "Consumer prices over the past 12 months. The U.S. rate was 3.7%.",
+      "chart": {
+        "kind": "line",
+        "scale": {
+          "min": 0,
+          "max": 6,
+          "ticks": [
+            {
+              "at": 0,
+              "text": "0%"
+            },
+            {
+              "at": 2,
+              "text": "2%"
+            },
+            {
+              "at": 4,
+              "text": "4%"
+            },
+            {
+              "at": 6,
+              "text": "6%"
+            }
+          ]
+        },
+        "x": [
+          {
+            "at": 0,
+            "text": "Jan 2025",
+            "align": "left"
+          },
+          {
+            "at": 0.454545,
+            "text": "Nov 2025",
+            "align": "center"
+          },
+          {
+            "at": 1,
+            "text": "Nov 2026",
+            "align": "right"
+          }
+        ],
+        "series": [
+          {
+            "name": "United States",
+            "color": "gray",
+            "values": [
+              3.0005,
+              2.3907,
+              2.3549,
+              2.7049,
+              3.0127,
+              2.7351,
+              2.3864,
+              3.2564,
+              4.2487,
+              3.3648,
+              3.7377,
+              3.677
+            ]
+          },
+          {
+            "name": "Boston area",
+            "color": "blue",
+            "values": [
+              3.8519,
+              2.4949,
+              2.9976,
+              3.2423,
+              3.2558,
+              2.771,
+              1.414,
+              1.9574,
+              3.2076,
+              3.705,
+              3.8091,
+              4.2326
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "claims",
+      "type": "chart",
+      "title": "New unemployment claims are running below last year’s level",
+      "source": "U.S. Department of Labor, via FRED",
+      "updated": "2026-12-25",
+      "updated_label": "Updated",
+      "note": "Not seasonally adjusted: claims rise every winter. The latest week may be revised.",
+      "period": "2026-12-19",
+      "sample": false,
+      "big": "7,583",
+      "label": "Week ending Dec 19",
+      "text": "Down 11% from 8,517 in the same week last year.",
+      "chart": {
+        "kind": "line",
+        "scale": {
+          "min": 0,
+          "max": 10000,
+          "ticks": [
+            {
+              "at": 0,
+              "text": "0"
+            },
+            {
+              "at": 5000,
+              "text": "5,000"
+            },
+            {
+              "at": 10000,
+              "text": "10,000"
+            }
+          ]
+        },
+        "x": [
+          {
+            "at": 0,
+            "text": "Oct 2025",
+            "align": "left"
+          },
+          {
+            "at": 0.492063,
+            "text": "May 2026",
+            "align": "center"
+          },
+          {
+            "at": 1,
+            "text": "Dec 2026",
+            "align": "right"
+          }
+        ],
+        "series": [
+          {
+            "name": "",
+            "color": "blue",
+            "values": [
+              5051,
+              5297,
+              4978,
+              5033,
+              5422,
+              6406,
+              5811,
+              6191,
+              5013,
+              8029,
+              7892,
+              8517,
+              7891,
+              7564,
+              9285,
+              7729,
+              6430,
+              6467,
+              6881,
+              5722,
+              5693,
+              4713,
+              5492,
+              4651,
+              4303,
+              3844,
+              4544,
+              4335,
+              4329,
+              4670,
+              4551,
+              4506,
+              4829,
+              4861,
+              4192,
+              4805,
+              4573,
+              4857,
+              6680,
+              7337,
+              5995,
+              5037,
+              4264,
+              4199,
+              4618,
+              4113,
+              4286,
+              3948,
+              4512,
+              4626,
+              4125,
+              4005,
+              4441,
+              4512,
+              4243,
+              4554,
+              4561,
+              5998,
+              5135,
+              5470,
+              4739,
+              7168,
+              6929,
+              7583
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "type": "map",
+      "title": "Unemployment is highest in Hampden County",
+      "source": "Bureau of Labor Statistics (BLS), via FRED",
+      "updated": "2026-12-02",
+      "updated_label": "Updated",
+      "note": "October 2026, the latest by county. Not seasonally adjusted, so not comparable with the state rate.",
+      "period": "2026-10-01",
+      "sample": false,
+      "highest": {
+        "name": "Hampden",
+        "value": "4.6%"
+      },
+      "lowest": {
+        "name": "Nantucket",
+        "value": "3.2%"
+      },
+      "counties": [
+        {
+          "name": "Barnstable",
+          "value": "3.6",
+          "shade": 2
+        },
+        {
+          "name": "Berkshire",
+          "value": "3.5",
+          "shade": 2
+        },
+        {
+          "name": "Bristol",
+          "value": "4.0",
+          "shade": 4
+        },
+        {
+          "name": "Dukes",
+          "value": "3.6",
+          "shade": 2
+        },
+        {
+          "name": "Essex",
+          "value": "3.8",
+          "shade": 4
+        },
+        {
+          "name": "Franklin",
+          "value": "3.4",
+          "shade": 1
+        },
+        {
+          "name": "Hampden",
+          "value": "4.6",
+          "shade": 4
+        },
+        {
+          "name": "Hampshire",
+          "value": "3.4",
+          "shade": 1
+        },
+        {
+          "name": "Middlesex",
+          "value": "3.4",
+          "shade": 1
+        },
+        {
+          "name": "Nantucket",
+          "value": "3.2",
+          "shade": 1
+        },
+        {
+          "name": "Norfolk",
+          "value": "3.4",
+          "shade": 1
+        },
+        {
+          "name": "Plymouth",
+          "value": "3.7",
+          "shade": 3
+        },
+        {
+          "name": "Suffolk",
+          "value": "3.7",
+          "shade": 3
+        },
+        {
+          "name": "Worcester",
+          "value": "3.7",
+          "shade": 3
+        }
+      ],
+      "legend": [
+        {
+          "shade": 4,
+          "text": "Above 3.7%"
+        },
+        {
+          "shade": 3,
+          "text": "3.7%"
+        },
+        {
+          "shade": 2,
+          "text": "3.5% to 3.6%"
+        },
+        {
+          "shade": 1,
+          "text": "3.4% or less"
+        }
+      ]
+    },
+    {
+      "id": "permits",
+      "type": "chart",
+      "title": "Massachusetts is permitting more homes than a year ago",
+      "source": "Census Bureau, via FRED",
+      "updated": "2026-12-23",
+      "updated_label": "Updated",
+      "note": "Seasonally adjusted. Monthly figures vary widely, so three-month totals are compared.",
+      "period": "2026-11-01",
+      "sample": false,
+      "big": "4,059",
+      "label": "Homes permitted, September to November",
+      "text": "Up 15% from 3,544 in the same months a year earlier.",
+      "chart": {
+        "kind": "bar",
+        "scale": {
+          "min": 0,
+          "max": 2000,
+          "ticks": [
+            {
+              "at": 0,
+              "text": "0"
+            },
+            {
+              "at": 1000,
+              "text": "1,000"
+            },
+            {
+              "at": 2000,
+              "text": "2,000"
+            }
+          ]
+        },
+        "x": [
+          {
+            "at": 0,
+            "text": "2025",
+            "align": "left"
+          },
+          {
+            "at": 0.521739,
+            "text": "2026",
+            "align": "left"
+          }
+        ],
+        "values": [
+          1058,
+          1018,
+          950,
+          1266,
+          994,
+          550,
+          1039,
+          982,
+          1517,
+          1105,
+          922,
+          770,
+          714,
+          609,
+          775,
+          1108,
+          1310,
+          1880,
+          1363,
+          1279,
+          1428,
+          1450,
+          1181
+        ],
+        "highlight": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "mbta",
+      "type": "chart",
+      "title": "The MBTA carried 25.5 million trips in September",
+      "source": "MassDOT open data",
+      "updated": "2026-11-16",
+      "updated_label": "Updated",
+      "note": "Preliminary. Lines show average weekday boardings. October is incomplete.",
+      "period": "2026-09-01",
+      "sample": false,
+      "big": "25.5M",
+      "label": "Trips in September",
+      "text": "Up 8.7% from a year earlier in MassDOT data.",
+      "chart": {
+        "kind": "line",
+        "scale": {
+          "min": 0,
+          "max": 400000,
+          "ticks": [
+            {
+              "at": 0,
+              "text": "0"
+            },
+            {
+              "at": 200000,
+              "text": "200k"
+            },
+            {
+              "at": 400000,
+              "text": "400k"
+            }
+          ]
+        },
+        "x": [
+          {
+            "at": 0,
+            "text": "Sep 2025",
+            "align": "left"
+          },
+          {
+            "at": 0.5,
+            "text": "Mar 2026",
+            "align": "center"
+          },
+          {
+            "at": 1,
+            "text": "Sep 2026",
+            "align": "right"
+          }
+        ],
+        "series": [
+          {
+            "name": "Commuter rail",
+            "color": "gray",
+            "values": [
+              100801,
+              104224,
+              111652,
+              106426,
+              101635,
+              99027,
+              111388,
+              113593,
+              114361,
+              106879,
+              113033,
+              114886,
+              116374
+            ]
+          },
+          {
+            "name": "Light rail",
+            "color": "white",
+            "values": [
+              128972,
+              137649,
+              131877,
+              86809,
+              125216,
+              127200,
+              131753,
+              144641,
+              125853,
+              139481,
+              132866,
+              113851,
+              136417
+            ]
+          },
+          {
+            "name": "Bus",
+            "color": "orange",
+            "values": [
+              324049,
+              324178,
+              304800,
+              277671,
+              279110,
+              270557,
+              312754,
+              329037,
+              335175,
+              331294,
+              328761,
+              312642,
+              348460
+            ]
+          },
+          {
+            "name": "Subway",
+            "color": "blue",
+            "values": [
+              350110,
+              368974,
+              353248,
+              310048,
+              311190,
+              324069,
+              345690,
+              365135,
+              360174,
+              390724,
+              344335,
+              330905,
+              383721
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "peers",
+      "type": "bars",
+      "title": "Boston transit growth ranks fifth among six large systems",
+      "source": "National Transit Database (FTA)",
+      "updated": "2026-12-01",
+      "updated_label": "Updated",
+      "note": "Trips in October 2026 against October 2025. One year of change; service levels also differ.",
+      "period": "2026-10-01",
+      "sample": false,
+      "bars": [
+        {
+          "city": "San Francisco Bay",
+          "agency": "BART",
+          "value": 14.1,
+          "text": "+14.1%",
+          "focus": false
+        },
+        {
+          "city": "Washington",
+          "agency": "WMATA",
+          "value": 9.15,
+          "text": "+9.2%",
+          "focus": false
+        },
+        {
+          "city": "Chicago",
+          "agency": "CTA",
+          "value": 6.42,
+          "text": "+6.4%",
+          "focus": false
+        },
+        {
+          "city": "New York City",
+          "agency": "NYC Transit",
+          "value": 6.02,
+          "text": "+6.0%",
+          "focus": false
+        },
+        {
+          "city": "Boston",
+          "agency": "MBTA",
+          "value": 3.53,
+          "text": "+3.5%",
+          "focus": true
+        },
+        {
+          "city": "Philadelphia",
+          "agency": "SEPTA",
+          "value": 2.72,
+          "text": "+2.7%",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "type": "research",
+      "title": "New research from the UMass Donahue Institute",
+      "source": "UMass Donahue Institute website",
+      "updated": "2026-12-01",
+      "updated_label": "Newest item",
+      "note": "umass.edu/donahue/publications",
+      "period": "2026-12-01",
+      "sample": false,
+      "updated_text": "December 2026",
+      "items": [
+        {
+          "title": "The Impacts of Federal Drug Pricing Policies on Biotech R&D in Massachusetts",
+          "url": "https://www.umass.edu/donahue/publications/impacts-federal-drug-pricing-policies-biotech-rd-massachusetts",
+          "month": "December 2026",
+          "first_seen": "2026-12-01"
+        },
+        {
+          "title": "Notes from the Board: GDP and Productivity Revised Downward while Labor Constraints Intensify…",
+          "url": "https://www.umass.edu/donahue/publications/notes-board-gdp-and-productivity-revised-downward-while-labor-constraints-intensify-massachusetts-economy-confronts-uncertainties-its-growth",
+          "month": "November 2026",
+          "first_seen": "2026-11-01"
+        },
+        {
+          "title": "Benchmarks Bulletin: State economy continues to grow in Q3, UMass journal reports",
+          "url": "https://www.umass.edu/donahue/publications/benchmarks-bulletin-state-economy-continues-grow-q3-umass-journal-reports",
+          "month": "November 2026",
+          "first_seen": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "type": "calendar",
+      "title": "Coming up",
+      "source": "BLS and BEA release schedules",
+      "updated": "2026-12-30",
+      "updated_label": "Checked",
+      "note": "Dates can change. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.",
+      "period": "2026-12-30",
+      "sample": false,
+      "rows": [
+        {
+          "date": "2027-01-05",
+          "name": "Job openings",
+          "about": "November data"
+        },
+        {
+          "date": "2027-01-08",
+          "name": "National jobs report",
+          "about": "December data"
+        },
+        {
+          "date": "2027-01-13",
+          "name": "Consumer prices",
+          "about": "December data"
+        },
+        {
+          "date": "2027-01-26",
+          "name": "State jobs and unemployment",
+          "about": "December data"
+        },
+        {
+          "date": "2027-01-28",
+          "name": "Gross domestic product",
+          "about": "Fourth quarter, advance estimate"
+        },
+        {
+          "date": "2027-01-29",
+          "name": "Employment costs",
+          "about": "Fourth quarter"
+        },
+        {
+          "date": "2027-02-02",
+          "name": "Job openings",
+          "about": "December data"
+        },
+        {
+          "date": "2027-02-05",
+          "name": "National jobs report",
+          "about": "January data"
+        },
+        {
+          "date": "2027-02-11",
+          "name": "Consumer prices",
+          "about": "January data"
+        },
+        {
+          "date": "2027-02-25",
+          "name": "Gross domestic product",
+          "about": "Fourth quarter, second estimate"
+        },
+        {
+          "date": "2027-03-05",
+          "name": "National jobs report",
+          "about": "February data"
+        },
+        {
+          "date": "2027-03-09",
+          "name": "Job openings",
+          "about": "January data"
+        }
+      ]
+    }
+  ]
+}
