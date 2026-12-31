@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "slides": [
     {
       "id": "comparison",
@@ -944,7 +944,7 @@
       "updated": "2026-12-30",
       "updated_label": "Checked",
       "note": "Dates can change. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.",
-      "period": "2026-12-30",
+      "period": "2026-12-31",
       "sample": false,
       "rows": [
         {
