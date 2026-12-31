@@ -731,7 +731,7 @@
       "sample": false,
       "big": "25.5M",
       "label": "Trips in September",
-      "text": "Up 8.7% from a year earlier in MassDOT data.",
+      "text": "Up 8.7% from a year earlier in MassDOT data. Federal data show a 3.0% rise.",
       "chart": {
         "kind": "line",
         "scale": {
