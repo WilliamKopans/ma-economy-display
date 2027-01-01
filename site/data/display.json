@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "slides": [
     {
       "id": "comparison",
@@ -394,14 +394,14 @@
       "type": "chart",
       "title": "New unemployment claims are running below last year’s level",
       "source": "U.S. Department of Labor, via FRED",
-      "updated": "2026-12-25",
+      "updated": "2027-01-01",
       "updated_label": "Updated",
       "note": "Not seasonally adjusted: claims rise every winter. The latest week may be revised.",
-      "period": "2026-12-19",
+      "period": "2026-12-26",
       "sample": false,
-      "big": "7,583",
-      "label": "Week ending Dec 19",
-      "text": "Down 11% from 8,517 in the same week last year.",
+      "big": "7,440",
+      "label": "Week ending Dec 26",
+      "text": "Down 6% from 7,891 in the same week last year.",
       "chart": {
         "kind": "line",
         "scale": {
@@ -444,7 +444,6 @@
             "name": "",
             "color": "blue",
             "values": [
-              5051,
               5297,
               4978,
               5033,
@@ -507,7 +506,8 @@
               4739,
               7168,
               6929,
-              7583
+              7583,
+              7440
             ]
           }
         ]
@@ -944,7 +944,7 @@
       "updated": "2026-12-30",
       "updated_label": "Checked",
       "note": "Dates can change. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.",
-      "period": "2026-12-31",
+      "period": "2027-01-01",
       "sample": false,
       "rows": [
         {
